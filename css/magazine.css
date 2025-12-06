@@ -1,0 +1,133 @@
+* {
+	box-sizing: border-box;
+	cursor: crosshair;
+	margin: 0px;
+	padding: 0px;
+	scroll-behavior: smooth;
+	user-select: none;
+}
+
+#container_contact {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	margin-top: 4rem;
+}
+
+#container_card {
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	margin-bottom: 4rem;
+}
+
+#container_card a {
+	color: blue;
+	text-decoration: none;
+}
+
+.card_contact {
+	align-items: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	perspective: 2000px;
+}
+
+.rotating_block {
+	height: 20rem;
+	margin-top: 1rem;
+	transform: rotateY(45deg) rotate(20deg);
+	transform-style: preserve-3d;
+	transition: transform 0.02s ease 0s, -webkit-transform 0.02s ease 0s;
+	
+	width: 20rem;
+}
+
+.face_contact {
+	align-items: center;
+	/* backface-visibility: hidden; */
+	display: flex;
+	height: 200%;
+	justify-content: center;
+	/* opacity: 0.7; */
+    /* border-radius: 50px; */
+	position: absolute;
+	transition: transform 1s ease 0s, -webkit-transform 1s ease 0s;
+	width: 200%;
+}
+
+
+
+.front_contact {
+	height: 200%;
+	transform: translateZ(2rem);
+	width: 200%;
+}
+
+.face_contact img {
+	width: 40rem;
+}
+
+.right_contact {
+	height: 200%;
+	transform: rotateY(90deg) translateZ(38rem);
+	width: 4rem;
+}
+
+.left_contact {
+	height: 200%;
+	transform: rotateY(-90deg) translateZ(2rem);
+	width: 4rem;
+}
+
+.back_contact {
+	height: 200%;
+	transform: rotateY(180deg) translateZ(2rem);
+	width: 200%;
+}
+
+.top_contact {
+	height: 4rem;
+	transform: rotateX(90deg) translateZ(2rem);
+	width: 200%;
+}
+
+.bottom_contact {
+	height: 4rem;
+	transform: rotateX(-90deg) translateZ(38em);
+	width: 200%;
+}
+
+.card_contact p {
+	margin-top: 4rem;
+}
+
+.github {
+	/* background-color: rgb(173, 42, 42); */
+    background-image: url("../img/laylow-back.png");
+}
+
+@media screen and (min-width: 300px) {
+	.card_contact {
+		margin: 4rem 8rem;
+	}
+}
+
+@media screen and (min-width: 900px) {
+	.card_contact {
+		margin: 4rem 12rem;
+	}
+}
+
+@media screen and (min-width: 300px) {
+	.card_contact {
+		margin: 4rem 8rem;
+	}
+}
+
+@media screen and (min-width: 900px) {
+	.card_contact {
+		margin: 4rem 12rem;
+	}
+}
